@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:interview_task_app/presentation/screens/home_screen.dart';
+import 'package:interview_task_app/presentation/screens/home/view/main_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
       builder: (_, child) => MaterialApp(
         title: 'Interview Task App',
         debugShowCheckedModeBanner: false,
-        home: HomeScreen(),
+        home: MainDrawer(),
       ),
     );
   }

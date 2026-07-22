@@ -11,6 +11,7 @@ class AppIcons {
   static const String logout = 'assets/icons/logout.svg';
   static const String message = 'assets/icons/message.svg';
   static const String notification = 'assets/icons/notification.svg';
+  static const String notification1 = 'assets/icons/notification1.svg';
   static const String profile = 'assets/icons/profile.svg';
   static const String search = 'assets/icons/search.svg';
   static const String setting = 'assets/icons/setting.svg';
